@@ -1,0 +1,7 @@
+{
+  "name": "three-gem-ts",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": { "three": "0.170.0" },
+  "devDependencies": { "@types/three": "0.170.0", "typescript": "5.6.3" }
+}

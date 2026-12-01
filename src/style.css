@@ -1,0 +1,4 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #0d1020; }
+canvas { display: block; touch-action: none; }
+#hud { position: fixed; left: 0; right: 0; bottom: 32px; text-align: center; pointer-events: none;
+       color: #e8ebff; font: 16px/1.5 system-ui, sans-serif; white-space: pre-line; }
